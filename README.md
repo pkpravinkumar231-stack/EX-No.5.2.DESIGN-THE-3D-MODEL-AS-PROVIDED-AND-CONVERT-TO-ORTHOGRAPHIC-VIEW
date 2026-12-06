@@ -20,23 +20,28 @@ To create orthographic view of given 3D model.
 
 3. Select the XY plane and click Create Sketch to start the tabletop design.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX-No.5.2.DESIGN-THE-3D-MODEL-AS-PROVIDED-AND-CONVERT-TO-ORTHOGRAPHIC-VIEW/blob/40c1e6585ab6f22452882dc0242d0a5149ae713a/Screenshot%202026-12-06%20195908.png
+)
 
 4. Choose the Rectangle tool from the Sketch toolbar and draw a square profile on the selected plane.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX-No.5.2.DESIGN-THE-3D-MODEL-AS-PROVIDED-AND-CONVERT-TO-ORTHOGRAPHIC-VIEW/blob/40c1e6585ab6f22452882dc0242d0a5149ae713a/Screenshot%202026-12-06%20195912.png
+)
 
 5. Apply Sketch Dimension (D) to specify the tabletop length and width as 30 mm × 30 mm.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX-No.5.2.DESIGN-THE-3D-MODEL-AS-PROVIDED-AND-CONVERT-TO-ORTHOGRAPHIC-VIEW/blob/40c1e6585ab6f22452882dc0242d0a5149ae713a/Screenshot%202026-12-06%20195914.png)
 
 6. Click Finish Sketch to complete the rectangular profile.
 
-![image alt]()
+![image alt](
+https://github.com/pkpravinkumar231-stack/EX-No.5.2.DESIGN-THE-3D-MODEL-AS-PROVIDED-AND-CONVERT-TO-ORTHOGRAPHIC-VIEW/blob/40c1e6585ab6f22452882dc0242d0a5149ae713a/Screenshot%202026-12-06%20195918.png
+)
 
 7. Select the closed rectangular profile and click Create → Extrude.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX-No.5.2.DESIGN-THE-3D-MODEL-AS-PROVIDED-AND-CONVERT-TO-ORTHOGRAPHIC-VIEW/blob/40c1e6585ab6f22452882dc0242d0a5149ae713a/Screenshot%202026-12-06%20195922.png
+)
 
 8. Enter 4 mm as the extrusion distance to create the tabletop. Set the operation to New Body and click OK.
 
@@ -54,7 +59,7 @@ To create orthographic view of given 3D model.
 
 15. Go to Create → Pattern → Rectangular Pattern from the Solid toolbar.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX-No.5.2.DESIGN-THE-3D-MODEL-AS-PROVIDED-AND-CONVERT-TO-ORTHOGRAPHIC-VIEW/blob/40c1e6585ab6f22452882dc0242d0a5149ae713a/Screenshot%202026-12-06%20195927.png)
 
 16. Set the Pattern Type to Features and select the extrusion feature of the first leg from the timeline.
 
@@ -68,19 +73,22 @@ To create orthographic view of given 3D model.
 
 21. Save the completed 3D model using File → Save.
 
-![image alt]()
+![image alt](
+https://github.com/pkpravinkumar231-stack/EX-No.5.2.DESIGN-THE-3D-MODEL-AS-PROVIDED-AND-CONVERT-TO-ORTHOGRAPHIC-VIEW/blob/40c1e6585ab6f22452882dc0242d0a5149ae713a/Screenshot%202026-12-06%20195929.png
+)
 
 22. Select File → New Drawing → From Design to create the engineering drawing.
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX-No.5.2.DESIGN-THE-3D-MODEL-AS-PROVIDED-AND-CONVERT-TO-ORTHOGRAPHIC-VIEW/blob/40c1e6585ab6f22452882dc0242d0a5149ae713a/Screenshot%202026-12-06%20195934.png)
 
 23. Choose the drawing sheet size and insert the Front View, Top View, Side View and Isometric View.
 
 ## OUTPUT
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX-No.5.2.DESIGN-THE-3D-MODEL-AS-PROVIDED-AND-CONVERT-TO-ORTHOGRAPHIC-VIEW/blob/40c1e6585ab6f22452882dc0242d0a5149ae713a/Screenshot%202026-12-06%20195936.png)
 
-![image alt]()
+![image alt](https://github.com/pkpravinkumar231-stack/EX-No.5.2.DESIGN-THE-3D-MODEL-AS-PROVIDED-AND-CONVERT-TO-ORTHOGRAPHIC-VIEW/blob/40c1e6585ab6f22452882dc0242d0a5149ae713a/Screenshot%202026-12-06%20195946.png
+)
 
 ## RESULT
 
